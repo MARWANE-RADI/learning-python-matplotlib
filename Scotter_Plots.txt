@@ -1,0 +1,23 @@
+
+
+from matplotlib import pyplot as plt
+plt.style.use("fivethirtyeight")
+
+
+x = [5,2,5,1,8,2,8,5,8,0,8,6,2,9,8,1,6,1,6,1,3,5,5,1,2,8,9]
+y = [7,3,4,5,2,5,2,6,8,1,2,6,4,9,0,1,6,7,2,9,5,9,6,3,0,0,9]
+
+color = [4,3,7,8,2,5,2,1,8,1,9,9,9,9,0,1,6,7,4,9,5,3,6,3,5,0,9]
+sizes = [500,200,500,100,800,200,800,500,800,000,800,600,200,900,800,100,600,100,600,100,300,500,500,100,200,800,900]
+plt.scatter(x , y ,s=sizes ,c=color ,
+edgecolor="g",linewidth=1,alpha=0.75)
+
+cbar = plt.colorbar()
+cbar.set_label("Satisfaction")
+
+plt.legend()
+plt.title("CODX")
+plt.xlabel("Time")
+plt.ylabel("Valur")
+plt.tight_layout()
+plt.show()

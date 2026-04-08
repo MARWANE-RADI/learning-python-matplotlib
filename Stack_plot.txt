@@ -1,0 +1,20 @@
+
+
+from matplotlib import pyplot as plt
+plt.style.use("fivethirtyeight")
+
+minutes=[1,2,3,4,5,6,7,8,9]
+
+player1 = [12,15,22,30,40,20,20,20,20]
+player2 = [10,12,15,14,26,23,20,36,42]
+player3 = [15,12,15,20,23,29,30,31,39]
+
+labels=["PLAYER1","PLAYER2","PLAYER3"]
+colors=["b","yellow","green"]
+plt.stackplot(minutes,player1,player2,player3,
+colors=colors,labels=labels)
+plt.title("STACK PLOT")
+plt.legend(loc=(0.07,0.05))
+plt.tight_layout()
+plt.show()
+
